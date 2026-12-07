@@ -1,0 +1,5 @@
+resource_group_name  = "rg-enterprise-dr-prod"
+primary_location     = "eastus"
+dr_location          = "westus2"
+vault_name           = "rsv-enterprise-asr-westus2"
+traffic_manager_name = "tm-enterprise-global-dr"
